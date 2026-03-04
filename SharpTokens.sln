@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharpTokens.Core", "SharpTokens.Core\SharpTokens.Core.csproj", "{0DF2FE92-FD6B-4C19-B753-37C1C6FB2F5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharpTokens.Tests", "SharpTokens.Tests\SharpTokens.Tests.csproj", "{1EFCEFA0-D7DD-430A-88E9-5B7CB085BB0A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0DF2FE92-FD6B-4C19-B753-37C1C6FB2F5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DF2FE92-FD6B-4C19-B753-37C1C6FB2F5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DF2FE92-FD6B-4C19-B753-37C1C6FB2F5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DF2FE92-FD6B-4C19-B753-37C1C6FB2F5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1EFCEFA0-D7DD-430A-88E9-5B7CB085BB0A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EFCEFA0-D7DD-430A-88E9-5B7CB085BB0A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EFCEFA0-D7DD-430A-88E9-5B7CB085BB0A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EFCEFA0-D7DD-430A-88E9-5B7CB085BB0A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
